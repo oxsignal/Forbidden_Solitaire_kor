@@ -7,16 +7,12 @@
 ## 다운로드 및 설치
 
 1. 게임을 종료합니다.
-2. [최신 릴리스](https://github.com/oxsignal/Forbidden_Solitaire_kor/releases/latest)에서 `ForbiddenSolitaire_KoreanPatch_Installer_1.10_v11.exe`를 받습니다.
-3. 설치기를 실행하고 *Forbidden Solitaire* 게임 폴더를 선택합니다.
+2. [최신 릴리스](https://github.com/oxsignal/Forbidden_Solitaire_kor/releases/latest)에서 `ForbiddenSolitaire_KoreanPatch_1.10_v11.zip`을 받습니다.
+3. ZIP의 `data` 폴더를 *Forbidden Solitaire* 게임 폴더에 풀고 파일 덮어쓰기를 허용합니다.
    - 기본 경로: `C:\Program Files (x86)\Steam\steamapps\common\Forbidden Solitaire`
 4. 게임을 다시 실행합니다. 뉴스 영상의 한국어 자막은 게임 옵션에서 **영상 자막**을 켜야 보입니다.
 
-설치기는 덮어쓸 파일을 게임 폴더의 `KoreanPatchBackup`에 백업합니다. 원래 파일로 돌아가려면 Windows **설치된 앱**에서 **Forbidden Solitaire 한국어 패치**를 제거하세요. Steam의 **게임 파일 무결성 검사**로도 원본을 복구할 수 있습니다.
-
-### 수동 설치
-
-설치기를 사용하지 않으려면 같은 릴리스의 `ForbiddenSolitaire_KoreanPatch_1.10_v11.zip`을 게임 설치 폴더에 풀고 파일 덮어쓰기를 허용하세요. 수동 설치 후 원상 복구는 Steam의 게임 파일 무결성 검사를 이용하세요.
+원래 파일로 돌아가려면 Steam의 **게임 파일 무결성 검사**를 이용하세요. 설치기 EXE는 보안 탐지를 확인하는 동안 배포를 보류했습니다.
 
 ## 패치 범위
 
@@ -28,6 +24,6 @@
 
 ## 파일 확인
 
-릴리스에 포함된 `SHA256SUMS.txt`에서 설치기와 수동 패치 ZIP의 SHA-256 값을 확인할 수 있습니다.
+릴리스에 포함된 `SHA256SUMS.txt`에서 패치 ZIP의 SHA-256 값을 확인할 수 있습니다.
 
 이 패치는 비공식 팬 번역이며 게임을 플레이하려면 원본 게임이 필요합니다. 한국어 글꼴에는 Noto Sans KR 및 Noto Serif KR을 사용했습니다([SIL Open Font License 1.1](https://openfontlicense.org/)).
